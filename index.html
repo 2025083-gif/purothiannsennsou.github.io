@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>プロティアン戦争</title>
+  <style>
+    body {
+      margin: 0;
+      background: black;
+      display: flex;
+      justify-content: center;
+      align-items: flex-start;
+      height: 100vh;
+    }
+
+    .screen {
+      position: relative;
+      width: 640px;
+    }
+
+    .screen img {
+      width: 100%;
+      display: block;
+    }
+
+    /* タイトル文字 */
+    .title {
+      position: absolute;
+      top: 35px;
+      left: 50%;
+      transform: translateX(-50%);
+      font-size: 50px;
+      font-weight: 900;
+      color: #ffd800;
+      -webkit-text-stroke: 3px #000;
+      text-shadow: 0 6px 0 #c97a00;
+      font-family: Impact, Arial Black, sans-serif;
+      white-space: nowrap;
+    }
+
+    /* ボタン */
+    .menu {
+      position: absolute;
+      top: 260px;
+      left: 50%;
+      transform: translateX(-50%);
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .menu button {
+      font-size: 20px;
+      font-weight: bold;
+      padding: 10px 30px;
+      border-radius: 8px;
+      border: 3px solid #000;
+      background: #ffb000;
+      cursor: pointer;
+    }
+
+    .menu button:hover {
+      background: #ffd000;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="screen">
+    <img src="nyanko.png" alt="タイトル画面">
+    <div class="title">プロティアン戦争</div>
+
+    <div class="menu">
+      <button>ゲームスタート</button>
+      <button>オプション</button>
+    </div>
+  </div>
+
+</body>
+</html>
